@@ -127,7 +127,6 @@ fun ListOfInterests() {
                                     Color.White
                                 }
                             ).value
-
                         )
                         .clickable {
                             selectedInterests = if (isSelected) {
@@ -135,12 +134,10 @@ fun ListOfInterests() {
                             } else {
                                 selectedInterests + it
                             }
-
                         }
                         .padding(15.dp),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.SpaceBetween
-
                 ) {
                     Text(
                         color = Color.DarkGray,
@@ -160,9 +157,8 @@ fun ListOfInterests() {
         }
     }
 }
-
 @Preview
 @Composable
-fun ListOfInterestsPreview() {
+private fun ListOfInterestsPreview() {
     ListOfInterests()
 }
